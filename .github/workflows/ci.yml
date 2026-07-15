@@ -22,11 +22,11 @@ jobs:
       - name: Install uv
         uses: astral-sh/setup-uv@v5
 
-      - name: Install package (provides the domain-tools console script)
-        run: uv pip install --system -e .
+      - name: Install package + test deps (provides the domain-tools console script)
+        run: uv pip install --system -e ".[test]"
 
       - name: Python tests
-        run: uv run --no-project pytest tests/ -q
+        run: pytest tests/ -q
 
       - name: SessionStart hook test
         run: bash tests/test_domain_detect.sh

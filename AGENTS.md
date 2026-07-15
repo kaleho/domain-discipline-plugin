@@ -26,7 +26,7 @@ tests/                                    pytest + bash suites
 
 - **Run the tests** (all must stay green):
   ```
-  uv run --no-project pytest tests/        # 76 Python tests
+  uv run --with pytest --no-project pytest tests/        # 79 Python tests
   bash tests/test_domain_detect.sh         # SessionStart hook (PASS=6)
   bash tests/test_install_codex.sh         # Codex installer (PASS=5)
   ```
