@@ -1,0 +1,35 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "domain-discipline"
+version = "0.1.0"
+description = "Capture and enforce solution domain knowledge (BL/PP/GG) and guard against duplicate work — a Claude Code plugin + portable CLI."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Kaleho", email = "ray@kaleho.com" }]
+keywords = ["claude-code", "plugin", "domain-driven-design", "agents", "codex"]
+# domain_tools.py is intentionally pure-stdlib — no runtime dependencies.
+dependencies = []
+
+[project.scripts]
+domain-tools = "domain_tools:main"
+
+[project.urls]
+Homepage = "https://github.com/kaleho/domain-discipline-plugin"
+Repository = "https://github.com/kaleho/domain-discipline-plugin"
+
+[tool.hatch.build.targets.wheel]
+sources = ["plugins/domain-discipline/scripts"]
+only-include = ["plugins/domain-discipline/scripts/domain_tools.py"]
+
+[tool.hatch.build.targets.sdist]
+include = [
+    "plugins/domain-discipline/scripts/domain_tools.py",
+    "tests/**",
+    "README.md",
+    "LICENSE",
+    "pyproject.toml",
+]

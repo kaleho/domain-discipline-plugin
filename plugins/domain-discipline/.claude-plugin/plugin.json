@@ -1,0 +1,19 @@
+{
+  "name": "domain-discipline",
+  "version": "0.1.0",
+  "description": "Capture and enforce solution domain knowledge (BL/PP/GG) and guard against duplicate work. Ships a tool skill, an onboarding skill, six /domain: commands, a SessionStart reminder hook, and a pure-stdlib domain-tools CLI.",
+  "author": {
+    "name": "Kaleho",
+    "email": "ray@kaleho.com"
+  },
+  "homepage": "https://github.com/kaleho/domain-discipline-plugin",
+  "repository": "https://github.com/kaleho/domain-discipline-plugin",
+  "license": "MIT",
+  "keywords": [
+    "domain-driven-design",
+    "domain-knowledge",
+    "duplication-guard",
+    "claude-code",
+    "codex"
+  ]
+}

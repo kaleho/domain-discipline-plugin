@@ -1,0 +1,15 @@
+{
+  "name": "kaleho",
+  "owner": {
+    "name": "Kaleho",
+    "email": "ray@kaleho.com"
+  },
+  "description": "Kaleho's Claude Code plugin marketplace.",
+  "plugins": [
+    {
+      "name": "domain-discipline",
+      "source": "./plugins/domain-discipline",
+      "description": "Capture and enforce solution domain knowledge (Business Logic, Patterns & Practices, Guidance & Guardrails) and guard against building features that already exist."
+    }
+  ]
+}

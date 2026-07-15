@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+.pytest_cache/
+
+# Domain tool runtime artifacts (should never be committed from a dev checkout)
+.domain/index.db
+
+# OS / editor
+.DS_Store
+*.swp
