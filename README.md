@@ -1,11 +1,10 @@
 # domain-discipline
 
-Capture and enforce a project's **domain knowledge**, and stop building features that already exist.
+Capture and enforce a project's **domain knowledge** so agents build on what your project already knows.
 
 `domain-discipline` is a [Claude Code](https://code.claude.com) plugin plus a portable, pure-stdlib
-CLI (`domain-tools`). It records domain knowledge as three rule families under `.domain/` and adds a
-**pre-build duplication check** so an agent surfaces "this already exists" *before* it plans a
-duplicate.
+CLI (`domain-tools`). It records domain knowledge as three rule families under `.domain/` that agents
+can query and apply:
 
 - **BL — Business Logic:** solution-specific rules (entities, state transitions, calculations).
 - **PP — Patterns & Practices:** reusable technology patterns (frameworks, infra, UX conventions).
@@ -13,10 +12,10 @@ duplicate.
 
 ## Why
 
-An agent that only checks "is this *consistent* with the existing rules?" will happily build a second
-implementation of something you already have. Consistency is not the same as non-duplication. This
-plugin makes the agent do a two-part existence check first — query the knowledge base **and** grep the
-code — and stop to talk to you on any overlap.
+A durable, queryable knowledge base lets an agent respect your established rules and conventions
+instead of re-deriving them each session. It also includes an optional pre-build check that can flag
+when similar functionality may already exist — a useful safeguard, but secondary to the core value:
+a lasting record of what your project knows.
 
 ## Install
 
@@ -110,4 +109,5 @@ green. See `AGENTS.md` for the full agent/contributor guide.
 
 ## License
 
-MIT © 2026 Kaleho. See [LICENSE](LICENSE).
+[0BSD](LICENSE) (BSD Zero-Clause) © 2026 Kaleho — use, modify, and redistribute freely, including in
+proprietary/closed-source products, with **no attribution required**.

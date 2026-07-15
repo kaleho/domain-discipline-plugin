@@ -8,7 +8,7 @@
   },
   "homepage": "https://github.com/kaleho/domain-discipline-plugin",
   "repository": "https://github.com/kaleho/domain-discipline-plugin",
-  "license": "MIT",
+  "license": "0BSD",
   "keywords": [
     "domain-driven-design",
     "domain-knowledge",

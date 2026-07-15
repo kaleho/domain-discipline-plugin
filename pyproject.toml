@@ -8,7 +8,7 @@ version = "0.1.0"
 description = "Capture and enforce solution domain knowledge (BL/PP/GG) and guard against duplicate work — a Claude Code plugin + portable CLI."
 readme = "README.md"
 requires-python = ">=3.10"
-license = { text = "MIT" }
+license = { text = "0BSD" }
 authors = [{ name = "Kaleho", email = "ray@kaleho.com" }]
 keywords = ["claude-code", "plugin", "domain-driven-design", "agents", "codex"]
 # domain_tools.py is intentionally pure-stdlib — no runtime dependencies.
